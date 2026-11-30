@@ -1,0 +1,72 @@
+{
+  "id": "creamy-miso-yogurt-lemon-pasta",
+  "title": "Creamy miso, yoghurt and lemon pasta",
+  "tag": "to-try",
+  "ingredients": [
+    { "name": "Dried pasta", "amount": "200g, spaghetti, linguine, rigatoni or fusilli" },
+    { "name": "Olive oil", "amount": "2 tbsp" },
+    { "name": "Medium onion", "amount": "1" },
+    { "name": "Garlic cloves", "amount": "3" },
+    { "name": "Chilli powder", "amount": "¼ to ½ tsp" },
+    { "name": "Black pepper", "amount": "½ tsp, plus extra to serve" },
+    { "name": "White miso paste", "amount": "2 tbsp, or 1½ tbsp red miso" },
+    { "name": "Full-fat Greek yoghurt", "amount": "4 tbsp, at room temperature" },
+    { "name": "Lemon", "amount": "1" },
+    { "name": "Salt", "amount": "a modest pinch, for the pasta water" }
+  ],
+  "instructions": [
+    "Bring a large pot of water to the boil with a modest pinch of salt. Meanwhile, dice the onion, mince the garlic and zest the lemon.",
+    "Drop the pasta into the boiling water and set a timer for 10 minutes. At the same time, heat the oil in a large frying pan over a medium heat and cook the onion for 5 to 6 minutes, stirring now and then, until soft and translucent.",
+    "Add the garlic, chilli powder and pepper and stir constantly for 1 minute until fragrant, then turn the heat off and slide the pan off the burner to cool.",
+    "Whisk the miso, yoghurt and lemon zest in a small bowl until smooth. Scoop out 120ml of the starchy pasta water, let it cool for 30 seconds, then whisk 2 tbsp of it into the bowl until thick and pourable.",
+    "At 10 minutes, drain the pasta and leave it in the colander for 45 to 60 seconds so the first blast of steam escapes, which stops the yoghurt splitting.",
+    "Tip the pasta into the pan with the onions, heat still off. Pour over the sauce and toss hard with tongs, adding the rest of the pasta water a tablespoon at a time until every strand is glossy.",
+    "Squeeze over the juice of a quarter to half the lemon, toss again, taste, and add more pepper, chilli or lemon if needed. Plate at once."
+  ],
+  "steps": [
+    { "kind": "add", "items": [{ "name": "Pasta", "amount": "200g", "note": "into a large pot of boiling water with a modest pinch of salt; set a timer for 10 minutes" }] },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Olive oil", "amount": "2 tbsp", "note": "large frying pan, medium heat" },
+        { "name": "Onion", "amount": "1 medium", "note": "finely diced" }
+      ]
+    },
+    { "kind": "wait", "duration": "5 to 6 minutes", "note": "stirring now and then, until soft and translucent" },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Garlic cloves", "amount": "3", "note": "minced" },
+        { "name": "Chilli powder", "amount": "¼ to ½ tsp" },
+        { "name": "Black pepper", "amount": "½ tsp", "note": "stir constantly" }
+      ]
+    },
+    { "kind": "wait", "duration": "1 minute", "note": "until fragrant; heat off, pan off the burner" },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "White miso paste", "amount": "2 tbsp", "note": "in a small bowl" },
+        { "name": "Greek yoghurt", "amount": "4 tbsp" },
+        { "name": "Lemon zest", "amount": "1 lemon", "note": "whisk until smooth" },
+        { "name": "Pasta water", "amount": "2 tbsp", "note": "scoop out 120ml, cool 30 seconds; whisk 2 tbsp in until thick and pourable" }
+      ]
+    },
+    { "kind": "wait", "duration": "Until the 10-minute timer", "note": "then drain the pasta, keeping the rest of the pasta water" },
+    { "kind": "wait", "duration": "45 to 60 seconds", "note": "pasta resting in the colander so the steam escapes and the yoghurt does not split" },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Drained pasta", "amount": "all of it", "note": "into the onion pan, heat still off" },
+        { "name": "Miso yoghurt sauce", "amount": "all of it", "note": "toss hard with tongs" },
+        { "name": "Pasta water", "amount": "1 tbsp at a time", "note": "while tossing, until glossy" }
+      ]
+    },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Lemon juice", "amount": "¼ to ½ lemon", "note": "toss once more; taste, adjust pepper, chilli or lemon" },
+        { "name": "Black pepper", "amount": "a little", "note": "to serve, at once" }
+      ]
+    }
+  ]
+}
