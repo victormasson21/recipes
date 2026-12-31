@@ -1,0 +1,78 @@
+{
+  "id": "lemon-halloumi-spinach-pasta",
+  "title": "Golden lemon and halloumi spinach pasta",
+  "tag": "to-try",
+  "ingredients": [
+    { "name": "Pasta", "amount": "180 to 200g, rigatoni, penne or fusilli" },
+    { "name": "Halloumi", "amount": "1 × 225g block" },
+    { "name": "Medium onion", "amount": "1" },
+    { "name": "Garlic cloves", "amount": "2 to 3" },
+    { "name": "Fresh spinach", "amount": "100g" },
+    { "name": "Large lemon", "amount": "1" },
+    { "name": "Olive oil", "amount": "1 to 2 tbsp" },
+    { "name": "Paprika", "amount": "½ tsp, sweet or smoked" },
+    { "name": "Turmeric", "amount": "¼ tsp, optional" },
+    { "name": "Chilli flakes", "amount": "a pinch, optional" },
+    { "name": "Black pepper", "amount": "to taste" },
+    { "name": "Salt", "amount": "a little, for the pasta water" }
+  ],
+  "instructions": [
+    "Cut the halloumi into 1.5 to 2cm cubes, slice or dice the onion, mince the garlic and zest the lemon.",
+    "Cook the pasta in lightly salted boiling water until al dente. Before draining, scoop out and keep 120ml of the pasta water.",
+    "While the pasta cooks, heat 1 tbsp oil in a large frying pan over a medium-high heat. Fry the halloumi in a single layer for 2 to 3 minutes per side until deeply golden. Lift out onto a plate.",
+    "Turn the heat to medium, add a splash more oil if the pan is dry, and cook the onion for 5 to 7 minutes until soft and just starting to caramelise.",
+    "Add the garlic, paprika, turmeric and a generous grind of pepper and stir constantly for about 1 minute until fragrant.",
+    "Pour in about 60ml of the pasta water to deglaze and scrape up the browned bits. Add the spinach and stir for 1 to 2 minutes until wilted.",
+    "Add the drained pasta, the halloumi, the lemon zest and 2 tbsp lemon juice. Toss over a low heat, adding splashes of the remaining pasta water until a light, glossy sauce coats everything.",
+    "Taste before adding any salt: the halloumi is salty. A squeeze more lemon or extra pepper is usually all it needs."
+  ],
+  "steps": [
+    { "kind": "add", "items": [{ "name": "Pasta", "amount": "180 to 200g", "note": "into lightly salted boiling water; cook until al dente and keep 120ml of the water before draining" }] },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Olive oil", "amount": "1 tbsp", "note": "large frying pan, medium-high heat" },
+        { "name": "Halloumi", "amount": "225g", "note": "1.5 to 2cm cubes, in a single layer" }
+      ]
+    },
+    { "kind": "wait", "duration": "2 to 3 minutes per side", "note": "until deeply golden and crisp; lift out onto a plate" },
+    { "kind": "add", "items": [{ "name": "Onion", "amount": "1 medium", "note": "thinly sliced or diced; heat to medium, a splash more oil if dry" }] },
+    { "kind": "wait", "duration": "5 to 7 minutes", "note": "until soft, translucent and just starting to caramelise" },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Garlic cloves", "amount": "2 to 3", "note": "finely minced" },
+        { "name": "Paprika", "amount": "½ tsp" },
+        { "name": "Turmeric", "amount": "¼ tsp", "note": "optional" },
+        { "name": "Chilli flakes", "amount": "a pinch", "note": "optional" },
+        { "name": "Black pepper", "amount": "a generous grind", "note": "stir constantly" }
+      ]
+    },
+    { "kind": "wait", "duration": "1 minute", "note": "until fragrant" },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Pasta water", "amount": "60ml", "note": "deglaze, scraping up the browned bits" },
+        { "name": "Fresh spinach", "amount": "100g" }
+      ]
+    },
+    { "kind": "wait", "duration": "1 to 2 minutes", "note": "stirring, until wilted; heat to low" },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Drained pasta", "amount": "all of it" },
+        { "name": "Crispy halloumi", "amount": "all of it" },
+        { "name": "Lemon zest", "amount": "1 lemon" },
+        { "name": "Lemon juice", "amount": "2 tbsp", "note": "toss well" },
+        { "name": "Pasta water", "amount": "the rest, in splashes", "note": "until a light, glossy sauce coats everything" }
+      ]
+    },
+    {
+      "kind": "add",
+      "items": [
+        { "name": "Lemon juice", "amount": "a squeeze more", "note": "to taste; no extra salt, the halloumi is salty" },
+        { "name": "Black pepper", "amount": "to taste", "note": "to serve" }
+      ]
+    }
+  ]
+}
